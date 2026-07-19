@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang=zh>
+  <head>
+    <meta name=generator content="Hugo 0.141.0">
+    <link rel=icon type=image/png href="images/favicon.png">
+    <meta charset=UTF-8>
+    <meta name=viewport content="width=device-width,initial-scale=1,user-scalable=no,maximum-scale=1,minimum-scale=1">
+    <meta name=author content="JoyPlay.com">
+    <link rel=preconnect href=https://fonts.gstatic.com>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel=stylesheet>
+    <meta name=description content="JoyPlay Technology is the world's cloud social game company, which helps various types of apps consume gold coins and improve user recharge and activity.">
+    <title>Vortexgammes&Apps - The world's leading social game SDK</title>
+    <meta name=keywords content="JoyPlay,Social Mini Games,Social,Live,1V1,Show,Chat,room,Games,Numeric,Probability,Algorithm,Slots,fishing,Blackjack,Sicbo,21,777,Poker,greedy,ludo,uno,sud,bigo,tango,poppo">
+    <link rel=canonical href=https://joysdk.com/>
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel=stylesheet>
+    <link rel=stylesheet href="css/home.css">
+    <link rel=stylesheet href="css/home_en.css">
+    <link rel=stylesheet href="css/animated.min.css">
+    <link rel=stylesheet href="css/sweetalert2.min.css">
+    <link rel=stylesheet href="css/swiper-bundle.min.css">
+    <script>
+      var baseURL="https://joysdk.com/en/",lang="en";
+      let setlang=sessionStorage.getItem("lang")
+    </script>
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/owl-carousel.min.js"></script>
+    <script src="js/animation.min.js"></script>
+    <script src="js/templatemo-custom.min.js"></script>
+    <script src="js/swiper-bundle.min.js"></script>
+    <script src="js/sweetalert2.min.js"></script>
+    <script src="js/config.js" defer></script>
+    <script src="js/dom.js" defer></script>
+    <script src="js/lazyMedia.js" defer></script>
+    <script src="js/auth.js" defer></script>
+    <script src="js/search.js" defer></script>
+    <script src="js/news.js" defer></script>
+    <script src="js/drawer.js" defer></script>
+    <script src="js/contact.js" defer></script>
+    <script src="js/highlight.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="header-area header-sticky">
+      <div class=container>
+        <div class=row>
+          <div class=col-12>
+            <nav class=main-nav>
+              <a href="index.html" class=logo>
+                <img src="images/logoo.png" alt>
+              </a>
+              <ul class=nav>
+                <li class=scroll-to-section>
+                  <a href="index.html#top">Home</a>
+                </li>
+                <li class=scroll-to-section>
+                  <a href="index.html#games">Product</a>
+                </li>
+                <li class=scroll-to-section>
+                  <a href="index.html#news">News</a>
+                </li>
+                <li class=scroll-to-section>
+                  <a href="index.html#about">About</a>
+                </li>
+                <li class=scroll-to-section>
+                  <a href="index.html#services">Services</a>
+                </li>
+                <li class=scroll-to-section>
+                  <a href="index.html#contact">Contact</a>
+                </li>
+                <li id=li-login class="scroll-to-section login-fail">
+                  <div class=main-blue-button>
+                    <a href="index.html#" onclick=toLogin()>Login</a>
+                  </div>
+                </li>
+                <li id=lang-btn>
+                  <img src="images/language-icon.png" alt>
+                  <span>中</span>
+                </li>
+              </ul>
+              <a id=openDrawer class=menu-trigger>
+                <span>menu</span>
+              </a>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="main-banner header-text wow fadeIn" id=top>
+      <div class=banner-bg-mobile data-wow-duration=1s data-wow-delay=1s>
+        <img src="images/video/v1.mp4" alt=hand>
+        <div class=video-box>
+          <video class=lazy-video autoplay loop muted playsinline preload="auto">
+            <source data-src=/en/video/v1.mp4 type=video/mp4>
+            您的浏览器不支持 HTML5 视频播放。
+          </video>
+        </div>
+      </div>
+
+      <div class=container>
+        <div class=row>
+          <div class=col-lg-12>
+            <div class=row>
+              <div class="col-lg-6 align-self-center">
+                <div class="left-content wow fadeInLeft" data-wow-duration=1s data-wow-delay=1s>
+                  <div class=introduction>
+                    <h2>MAKE</h2>
+                    <h3>vortex Gammes&Apps</h3>
+                    <h1>
+                      Vortex is a globally leading interactive gaming SDK that has helped many well-known manufacturers in Europe, America, the Middle East, and Southeast to build game scenarios in various audio and video apps.
+                    </h1>
+                  </div>
+                  <form id=search action="index.html#" method=GET>
+                    <fieldset>
+                      <input type=address name=address class=email placeholder="Your app/website URL..." autocomplete=on>
+                    </fieldset>
+                    <fieldset>
+                      <button type=submit class=main-button>Integrate</button>
+                    </fieldset>
+                  </form>
+                </div>
+              </div>
+              <div class=col-lg-6>
+                <div class="right-image wow fadeInRigh" data-wow-duration=1s data-wow-delay=0.5s>
+                  <img src="images/banner-right-image.png" alt="team meeting">
+                  <div class="video-box">
+    <video width="100%" autoplay muted loop playsinline>
+        <source src="images/video/v1.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+
+    <div id="games" class="title section">
+    <div class="container">
+        <h3>
+            <img src="images/title-verticalBar.png" class="web wow slideInUp" data-wow-duration="0.5s" data-wow-delay="0.3s" alt="Bar">
+            <img src="images/title-line.png" class="mobile wow slideInUp" data-wow-duration="0.5s" data-wow-delay="0.3s" alt="Line">
+            <div class="wow fadeIn" data-wow-duration="0.5s" data-wow-delay="0.3s">
+                OUR<span> GAMES</span>
+            </div>
+        </h3>
+    </div>
+</div>
+
+<div class="our-games section">
+    <div class="container">
+        <!-- نسخة سطح المكتب -->
+        <div class="grid-container-web">
+            <div class="left-column item">
+                <img src="images/video/ludo_web.png" alt="Ludo">
+                <video class="lazy-video" autoplay muted loop playsinline>
+                    <source src="images/video/ludo_web.mp4" type="video/mp4">
+                </video>
+                <div class="overlay"><p>Ludo</p></div>
+            </div>
+            
+            <div class="middle-column">
+                <div class="middle-block item">
+                    <img src="images/video/uno.jpeg" alt="UNO">
+                    <div class="overlay"><p>UNO</p></div>
+                </div>
+                <div class="middle-block item">
+                    <img src="images/video/evil.jpeg" alt="Angel&Evil">
+                    <div class="overlay"><p>Angel&Evil</p></div>
+                </div>
+                <div class="middle-block item">
+                    <img src="images/video/fish.jpeg" alt="Fish">
+                    <div class="overlay"><p>Fish</p></div>
+                </div>
+            </div>
+
+            <div class="right-column">
+                <div class="right-block-top item">
+                    <img src="images/video/zeus.jpg" alt="Zeus">
+                    <div class="overlay"><p>Zeus</p></div>
+                </div>
+                <div class="right-block-bottom item">
+                    <img src="images/video/rummy_web.png" alt="Rummy">
+                    <video class="lazy-video" autoplay muted loop playsinline>
+                        <source src="images/video/rummy_mobile.png" type="video/mp4">
+                    </video>
+                    <div class="overlay"><p>Rummy</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+       
+    <div id=news class="title section">
+      <div class=container>
+        <h3>
+          <img src="images/title-verticalBar.png" class="web wow slideInUp" data-wow-duration=0.5s data-wow-delay=0.3s alt>
+          <img src="images/title-line.png" class="mobile wow slideInUp" data-wow-duration=0.5s data-wow-delay=0.3s alt>
+          <div class="wow fadeIn" data-wow-duration=0.5s data-wow-delay=0.3s>
+            News<span></span></span>
+          </div>
+        </h3>
+        <div class=learn-more-btn>See all</div>
+      </div>
+    </div>
+    <div class=news>
+      <div class=container>
+        <div class="row news-web">
+          <div class=col-lg-7>
+            <div class="section-heading left-content wow fadeInLeft" data-wow-duration=1s data-wow-delay=0.25s>
+              <div class=swiper mySwiper>
+                <div class=swiper-wrapper>
+                  <!-- الخبر 1 -->
+<div class="swiper-slide">
+    <img src="images/video/12.jpg" alt="News 1" class="lazy">
+</div>
+
+<!-- الخبر 2 -->
+
+
+
+                </div>
+                <div class=swiper-pagination></div>
+              </div>
+              <div class=introduction>
+               
+                
+              </div>
+            </div>
+          </div>
+          <div class=col-lg-5>
+            <div class="right-content wow fadeInRight" data-wow-duration=1s data-wow-delay=0.25s>
+              <div class=news-list>
+                <img src="images/video/2.jpg" alt="News 1" style="width: 50px;">
+                  <div>2025-09-12</div>
+                  <div>
+                    <p class=multi-line-ellipsis>H5 Mini-Games: The Next Trillion-Dollar Gateway for Overseas Social Networking?</p>
+                    <span>Market Report</span>
+                  </div>
+                  <div></div>
+                </div>
+                <div class="item active" data-link=https://joysdk.com/en/news/overseas-middle-eastern-voice-chat-socializing-unveiling-the-desert-gold-rush-with-annual-revenue-of-ten-billion-dollars-why-it-continues-to-thrive/>
+                  <div>2025-08-10</div>
+                  <div>
+                    <p class=multi-line-ellipsis>Overseas Middle Eastern Voice Chat Socializing: Unveiling the "Desert Gold Rush" with Annual Revenue of Ten Billion Dollars – Why It Continues to Thrive?</p>
+                    <span>Market Report</span>
+                  </div>
+                  <div></div>
+                </div>
+                <div class="item active" data-link=https://joysdk.com/en/news/a-hidden-unicorn-with-8-million-maus-how-this-overseas-live-streaming-social-app-took-the-world-by-storm-with-gamification/>
+                  <div>2025-06-03</div>
+                  <div>
+                    <p class=multi-line-ellipsis>A Hidden Unicorn with 8 Million MAUs: How This Overseas Live-Streaming Social App Took the World by Storm with Gamification!</p>
+                    <span>Market Report</span>
+                  </div>
+                  <div></div>
+                </div>
+                <div class="item active" data-link=https://joysdk.com/en/news/opportunities-and-challenges-for-social-apps-expanding-to-southeast-asia/>
+                  <div>2025-01-25</div>
+                  <div>
+                    <p class=multi-line-ellipsis>Opportunities and Challenges for Social Apps Expanding to Southeast Asia</p>
+                    <span>Market Report</span>
+                  </div>
+                  <div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class=news-mobile>
+      <div class="section-heading wow left-content fadeInLeft" data-wow-duration=1s data-wow-delay=0.5s>
+        <div class=swiper mySwiper>
+          <div class=swiper-wrapper>
+            
+          <div class=swiper-pagination></div>
+        </div>
+        
+        </div>
+      </div>
+    </div>
+    <div id=about class="title section">
+      <div class=container>
+        <h3>
+          <img src="images/title-verticalBar.png" class="web wow slideInUp" data-wow-duration=0.5s data-wow-delay=0.3s alt>
+          <img src="images/title-line.png" class="mobile wow slideInUp" data-wow-duration=0.5s data-wow-delay=0.3s alt>
+          <div class="wow fadeIn" data-wow-duration=0.5s data-wow-delay=0.3s>
+            ABOUT<span> US</span></span>
+          </div>
+        </h3>
+      </div>
+    </div>
+    
+
+
+
+<div class="about-us section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 left-content">
+                
+                <!-- 1. Corporate Strategic Positioning -->
+                <div class="item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.1s">
+                    <div class="icon"><img src="images/video/about1.png" alt="Icon"></div>
+                    <div class="right-text">
+                        <h4>Corporate Strategic Positioning</h4>
+                        <ul>
+                            <li>We uphold in-house game development and adhere to the core positioning of "focusing on games and servicing platforms".</li>
+                            <li>We concentrate on innovation and gameplay iteration in the gaming sector.</li>
+                            <li>We aim to deliver high-quality, user-centric game content.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 2. Big Data Algorithm -->
+                <div class="item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+                    <div class="icon"><img src="images/video/about2.png" alt="Icon"></div>
+                    <div class="right-text">
+                        <h4>Big Data Algorithm</h4>
+                        <p>Fair math formula, verified by a large number of users.</p>
+                    </div>
+                </div>
+
+                <!-- 3. Data Reporting -->
+                <div class="item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.3s">
+                    <div class="icon"><img src="images/video/about3.png" alt="Icon"></div>
+                    <div class="right-text">
+                        <h4>Data Reporting</h4>
+                        <p>Clear data statement, including daily report and retention.</p>
+                    </div>
+                </div>
+
+                <!-- 4. Network Security -->
+                <div class="item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.4s">
+                    <div class="icon"><img src="images/video/about4.png" alt="Icon"></div>
+                    <div class="right-text">
+                        <h4>Network Security</h4>
+                        <p>Multilayer encryption algorithm, timely anomaly warning, real-time anti brush monitoring.</p>
+                    </div>
+                </div>
+
+                <!-- 5. User Experience -->
+                <div class="item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.5s">
+                    <div class="icon"><img src="images/video/about5.png" alt="Icon"></div>
+                    <div class="right-text">
+                        <h4>User Experience</h4>
+                        <p>Excellent user experience and exciting award-winning interaction.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+          <div class="col-lg-6 right-content right-content-web wow fadeIn" data-wow-duration=0.6s data-wow-delay=0.2s>
+            <img data-src=/en/images/about-people.png alt class=lazy>
+          </div>
+          <div class="right-content right-content-mobile wow fadeIn" data-wow-duration=0.6s data-wow-delay=0.2s>
+            <img data-src=/en/images/about-people.png alt class=lazy>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id=services class="title section">
+      <div class=container>
+        <h3>
+          <img src="images/title-verticalBar.png" class="web wow slideInUp" data-wow-duration=0.5s data-wow-delay=0.3s alt>
+          <img src="images/title-line.png" class="mobile wow slideInUp" data-wow-duration=0.5s data-wow-delay=0.3s alt>
+          <div class="wow fadeIn" data-wow-duration=0.5s data-wow-delay=0.3s>SERVICES<span></span></div>
+        </h3>
+      </div>
+    </div>
+    <div class=our-services section>
+      <div class=container>
+        <div class=services-bg>
+          <div class=gray></div>
+          <div class=black></div>
+        </div>
+        <div class=row>
+          <div class="col-lg-5 right-content right-content-mobile wow fadeInRight" data-wow-duration=1s data-wow-delay=0.2s>
+            <div class=row>
+              <div class="col-lg-12 piece">
+                <div class=first-bar progress-skill-bar>
+                  <div class=description>
+                    <h4>Consume Coins</h4>
+                    <span>80%</span>
+                  </div>
+                  <div class=filled-bar></div>
+                  <div class=full-bar></div>
+                </div>
+              </div>
+              <div class="col-lg-12 piece">
+                <div class=second-bar progress-skill-bar>
+                  <div class=description>
+                    <h4>Promote Recharge</h4>
+                    <span>88%</span>
+                  </div>
+                  <div class=filled-bar></div>
+                  <div class=full-bar></div>
+                </div>
+              </div>
+              <div class="col-lg-12 piece">
+                <div class=third-bar progress-skill-bar>
+                  <div class=description>
+                    <h4>Improve Activity</h4>
+                    <span>96%</span>
+                  </div>
+                  <div class=filled-bar></div>
+                  <div class=full-bar></div>
+                </div>
+              </div>
+            </div>
+          </div>
+         <div class="col-lg-7 align-self-center wow fadeInLeft left-content" data-wow-duration="1s" data-wow-delay="0.2s">
+    <div>
+        <!-- تم تغيير data-src إلى src، وإزالة كلاس lazy -->
+        <img src="images/video/service1.png" alt="Service Team">
+    </div>
+</div>
+          <div class="col-lg-5 wow fadeInRight right-content right-content-web" data-wow-duration=1s data-wow-delay=0.2s>
+            <div class=row>
+              <div class="col-lg-12 piece">
+                <div class=first-bar progress-skill-bar>
+                  <div class=description>
+                    <h4>Consume Coins</h4>
+                    <span>80%</span>
+                  </div>
+                  <div class=filled-bar></div>
+                  <div class=full-bar></div>
+                </div>
+              </div>
+              <div class="col-lg-12 piece">
+                <div class=second-bar progress-skill-bar>
+                  <div class=description>
+                    <h4>Promote Recharge</h4>
+                    <span>88%</span>
+                  </div>
+                  <div class=filled-bar></div>
+                  <div class=full-bar></div>
+                </div>
+              </div>
+              <div class="col-lg-12 piece">
+                <div class=third-bar progress-skill-bar>
+                  <div class=description>
+                    <h4>Improve Activity</h4>
+                    <span>96%</span>
+                  </div>
+                  <div class=filled-bar></div>
+                  <div class=full-bar></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class=bottom-text>
+          <p>
+            Vortex gammes&apps is a real-time interactive game service provider, focusing on real-time game solutions for overseas mobile terminals. Developers can simply call JoyPlay's API and build real-time game in applications within 30 minutes. JoyPlay's games include Multiplayer Dice, Multiplayer Ferris Wheel, Slots, 777, Blackjack, VideoPoker, Multiplayer Poker, Car Racing, Football, Number Games, etc.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div id=contact class="title section">
+      <div class=container>
+        <h3>
+          <img src="images/title-verticalBar.png" class="web wow slideInUp" data-wow-duration=0.5s data-wow-delay=0.3s alt>
+          <img src="images/title-line.png" class="mobile wow slideInUp" data-wow-duration=0.5s data-wow-delay=0.3s alt>
+          <div class="wow fadeIn" data-wow-duration=0.5s data-wow-delay=0.3s>CONTACT<span> Now</span></div>
+        </h3>
+      </div>
+    </div>
+    <div id=contact class="contact-us section">
+      <div class=container>
+        <div class=row>
+          <div class="col-lg-6 wow fadeInLeft" data-wow-duration=0.5s data-wow-delay=0.25s>
+            <div class=section-heading>
+              <h2>Feel Free To Send Us A Message About Your Needs</h2>
+              <p></p>
+              <div class=phone-info>
+                <div class=bscreen>
+                  <h4><span>Whatsapp: <a href="index.html#" onclick=return!1>+852 5498 7223</a></span></h4>
+                  <h4><span>Telegram: <a href=https://t.me/joysdk>@donjoyplay</a></span></h4>
+                  <h4><span>Email: <a href="index.html#" onclick=return!1>don@joysdk.com</a></span></h4>
+                </div>
+                <div class=mscreen>
+                  <div>
+                    <img data-src=/en/images/email-icon.png alt class=lazy>
+                    <div>don@joysdk.com</div>
+                  </div>
+                  <div>
+                    <img data-src=/en/images/phone-icon.png alt class=lazy>
+                    <div>+852 5498 7223</div>
+                  </div>
+                  <div>
+                    <img data-src=/en/images/tg-icon.png alt class=lazy>
+                    <div>TG: @donjoyplay</div>
+                  </div>
+                  <div>
+                    <img data-src=/en/images/position-icon.png alt class=lazy>
+                    <div>HONG KONG: OFFICE 5, 8/F, MEGA CUBE, 8 WANG KWONG ROAD, KOWLOON BAY, KOWLOON, HONG KONG.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 wow fadeInRight" data-wow-duration=0.5s data-wow-delay=0.25s>
+            <div class=right-content>
+              <form id=contact action=javaScript:; method=post onsubmit="return validateForm()">
+                <div class=form-loading-mark>
+                  <div class=loader></div>
+                </div>
+                <div class=row>
+                  <div class=col-lg-6>
+                    <fieldset>
+                      <input type=name name=name id=name placeholder=Name pattern=^\s* autocomplete=on required oninvalid='this.setCustomValidity("Enter your name")' oninput='this.setCustomValidity("")'>
+                    </fieldset>
+                  </div>
+                  <div class=col-lg-6>
+                    <fieldset>
+                      <input type=surname name=surname id=surname pattern=^\s* placeholder=Surname autocomplete=on required oninvalid='this.setCustomValidity("Enter your surname")' oninput='this.setCustomValidity("")'>
+                    </fieldset>
+                  </div>
+                  <div class=col-lg-12>
+                    <fieldset>
+                      <input type=text name=emailAddress id=email pattern=[\s\S]*@[\s\S]+ placeholder="Your Email" title="Please enter a valid email address" autocomplete=on required oninvalid='this.setCustomValidity("Please enter a valid email address")' oninput='this.setCustomValidity("")'>
+                    </fieldset>
+                  </div>
+                  <div class=col-lg-12>
+                    <fieldset>
+                      <textarea name=message type=text pattern=[^\s]* class=form-control id=message placeholder=Message required oninvalid='this.setCustomValidity("Let us know your requirements")' oninput='this.setCustomValidity("")'></textarea>
+                    </fieldset>
+                  </div>
+                  <div class=col-lg-12>
+                    <fieldset>
+                      <button type=submit id=form-submit class=main-button>Send Message</button>
+                    </fieldset>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div class=position>
+            <div>
+             
+              HONG KONG: OFFICE 5, 8/F, MEGA CUBE, 8 WANG KWONG ROAD, KOWLOON BAY, KOWLOON, HONG KONG.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <div class=container>
+        <div class=row>
+          <div class="col-lg-12 wow fadeIn" data-wow-duration=1s data-wow-delay=0.25s>
+            <p>© Copyright 2019 - 2025 JoyPlay All Rights Reserved.<br><a rel=nofollow href="privacy.html">Privacy Policy</a></p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div id=overlay class=overlay></div>
+    <div id=drawer class=drawer>
+      <div id=closeDrawer class=close-btn>
+        <img src="images/close-icon.png" alt>
+      </div>
+      <ul>
+        <li><a href="index.html#top">Home</a></li>
+        <li><a href="index.html#games">Product</a></li>
+        <li><a href="index.html#news">News</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </body>
+</html>
+
